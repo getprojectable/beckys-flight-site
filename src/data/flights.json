@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:09:41.083Z",
+  "updatedAt": "2026-12-15T11:09:08.023Z",
   "combos": {
     "2027-03-12_4": {
       "depart": "2027-03-12",
@@ -3073,7 +3073,7 @@
       "depart": "2027-03-17",
       "return": "2027-03-22",
       "nights": 5,
-      "fetchedAt": "2026-12-13T11:07:48.758Z",
+      "fetchedAt": "2026-12-15T11:08:44.993Z",
       "googleFlightsUrl": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTE3agcIARIDQ0lEcgcIARIDUFNQGh4SCjIwMjctMDMtMjJqBwgBEgNQU1ByBwgBEgNDSURAAUABQAFIAXABmAEB&tfu=EgIIAQ",
       "options": [
         {
@@ -3094,7 +3094,7 @@
           "durationMin": 465,
           "departTime": "2027-03-17 15:21",
           "arriveTime": "2027-03-17 21:06",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3akY2UVlRQWhvRFZWTkVPQnh3eGVrRyIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0=",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3akY2UVlRQWhvRFZWTkVPQnh3eGVrRyIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0=",
           "returnFlight": {
             "origin": "PSP",
             "destination": "CID",
@@ -3138,7 +3138,7 @@
           "durationMin": 695,
           "departTime": "2027-03-17 07:45",
           "arriveTime": "2027-03-17 17:20",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFaE5WUVRJMk0zeFZRVEkzTlRGOFZVRXlOakF5R2dzSSsvVUdFQUlhQTFWVFJEZ2NjUHYxQmc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJERU4iLG51bGwsIlVBIiwiMjc1MSJdLFsiREVOIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiVUEiLCIyNjAyIl1dXQ==",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFaE5WUVRJMk0zeFZRVEkzTlRGOFZVRXlOakF5R2dzSSsvVUdFQUlhQTFWVFJEZ2NjUHYxQmc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJERU4iLG51bGwsIlVBIiwiMjc1MSJdLFsiREVOIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiVUEiLCIyNjAyIl1dXQ==",
           "returnFlight": {
             "origin": "PSP",
             "destination": "CID",
@@ -3165,7 +3165,29 @@
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1199,
+          "price": 1135,
+          "airlines": [
+            "United"
+          ],
+          "flightNumbers": [
+            "UA 1500",
+            "UA 1812",
+            "UA 2428"
+          ],
+          "stops": 2,
+          "layovers": [
+            "DEN",
+            "SFO"
+          ],
+          "durationMin": 692,
+          "departTime": "2027-03-17 08:55",
+          "arriveTime": "2027-03-17 18:27",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFaFJWUVRFMU1EQjhWVUV4T0RFeWZGVkJNalF5T0JvTENQdjFCaEFDR2dOVlUwUTRISEQ3OVFZPSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIkRFTiIsbnVsbCwiVUEiLCIxNTAwIl0sWyJERU4iLCIyMDI3LTAzLTE3IiwiU0ZPIixudWxsLCJVQSIsIjE4MTIiXSxbIlNGTyIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiMjQyOCJdXV0="
+        },
+        {
+          "origin": "CID",
+          "destination": "PSP",
+          "price": 1176,
           "airlines": [
             "United"
           ],
@@ -3182,29 +3204,27 @@
           "durationMin": 642,
           "departTime": "2027-03-17 08:55",
           "arriveTime": "2027-03-17 17:37",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFaE5WUVRFMU1EQjhWVUUzTnpSOFZVRTFOREExR2dzSXJhZ0hFQUlhQTFWVFJEZ2NjSzJvQnc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIkRFTiIsbnVsbCwiVUEiLCIxNTAwIl0sWyJERU4iLCIyMDI3LTAzLTE3IiwiTEFYIixudWxsLCJVQSIsIjc3NCJdLFsiTEFYIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiVUEiLCI1NDA1Il1dXQ=="
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFaE5WUVRFMU1EQjhWVUUzTnpSOFZVRTFOREExR2dzSTJwWUhFQUlhQTFWVFJEZ2NjTnFXQnc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIkRFTiIsbnVsbCwiVUEiLCIxNTAwIl0sWyJERU4iLCIyMDI3LTAzLTE3IiwiTEFYIixudWxsLCJVQSIsIjc3NCJdLFsiTEFYIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiVUEiLCI1NDA1Il1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1321,
+          "price": 1350,
           "airlines": [
             "United"
           ],
           "flightNumbers": [
-            "UA 4673",
-            "UA 1363",
-            "UA 5405"
+            "UA 263",
+            "UA 785"
           ],
-          "stops": 2,
+          "stops": 1,
           "layovers": [
-            "ORD",
-            "LAX"
+            "ORD"
           ],
-          "durationMin": 587,
-          "departTime": "2027-03-17 09:50",
-          "arriveTime": "2027-03-17 17:37",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFaFJWUVRRMk56TjhWVUV4TXpZemZGVkJOVFF3TlJvTENNZUhDQkFDR2dOVlUwUTRISERIaHdnPSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCI0NjczIl0sWyJPUkQiLCIyMDI3LTAzLTE3IiwiTEFYIixudWxsLCJVQSIsIjEzNjMiXSxbIkxBWCIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiNTQwNSJdXV0="
+          "durationMin": 578,
+          "departTime": "2027-03-17 07:45",
+          "arriveTime": "2027-03-17 15:23",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZ3RWUVRJMk0zeFZRVGM0TlJvTENMU2VDQkFDR2dOVlUwUTRISEMwbmdnPSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiNzg1Il1dXQ=="
         },
         {
           "origin": "CID",
@@ -3224,7 +3244,27 @@
           "durationMin": 426,
           "departTime": "2027-03-17 07:45",
           "arriveTime": "2027-03-17 12:51",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZ3hWUVRJMk0zeFZRVEkzTWpnYUN3aXhwd2dRQWhvRFZWTkVPQnh3c2FjSSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiMjcyOCJdXV0="
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZ3hWUVRJMk0zeFZRVEkzTWpnYUN3aXhwd2dRQWhvRFZWTkVPQnh3c2FjSSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJQU1AiLG51bGwsIlVBIiwiMjcyOCJdXV0="
+        },
+        {
+          "origin": "CID",
+          "destination": "PSP",
+          "price": 1384,
+          "airlines": [
+            "United"
+          ],
+          "flightNumbers": [
+            "UA 1500",
+            "UA 2112"
+          ],
+          "stops": 1,
+          "layovers": [
+            "DEN"
+          ],
+          "durationMin": 349,
+          "departTime": "2027-03-17 08:55",
+          "arriveTime": "2027-03-17 12:44",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0lnYmtJRUFJYUExVlRSRGdjY0lHNUNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTciLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -3244,47 +3284,7 @@
           "durationMin": 366,
           "departTime": "2027-03-17 14:39",
           "arriveTime": "2027-03-17 18:45",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTciLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
-        },
-        {
-          "origin": "CID",
-          "destination": "PSP",
-          "price": 1507,
-          "airlines": [
-            "United"
-          ],
-          "flightNumbers": [
-            "UA 1500",
-            "UA 2112"
-          ],
-          "stops": 1,
-          "layovers": [
-            "DEN"
-          ],
-          "durationMin": 349,
-          "departTime": "2027-03-17 08:55",
-          "arriveTime": "2027-03-17 12:44",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0lwWmtKRUFJYUExVlRSRGdjY0tXWkNRPT0iLFtbIkNJRCIsIjIwMjctMDMtMTciLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
-        },
-        {
-          "origin": "CID",
-          "destination": "PSP",
-          "price": 1924,
-          "airlines": [
-            "United"
-          ],
-          "flightNumbers": [
-            "UA 4673",
-            "UA 785"
-          ],
-          "stops": 1,
-          "layovers": [
-            "ORD"
-          ],
-          "durationMin": 453,
-          "departTime": "2027-03-17 09:50",
-          "arriveTime": "2027-03-17 15:23",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZ3hWUVRRMk56TjhWVUUzT0RVYUN3aTczZ3NRQWhvRFZWTkVPQnh3dTk0TCIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiVUEiLCI0NjczIl0sWyJPUkQiLCIyMDI3LTAzLTE3IiwiUFNQIixudWxsLCJVQSIsIjc4NSJdXV0="
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTciLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -3304,30 +3304,7 @@
           "durationMin": 348,
           "departTime": "2027-03-17 07:35",
           "arriveTime": "2027-03-17 11:23",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0l0WVlORUFJYUExVlRSRGdjY0xXR0RRPT0iLFtbIkNJRCIsIjIwMjctMDMtMTciLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
-        },
-        {
-          "origin": "CID",
-          "destination": "PSP",
-          "price": 2583,
-          "airlines": [
-            "American",
-            "Alaska"
-          ],
-          "flightNumbers": [
-            "AA 3963",
-            "AS 407",
-            "AS 1461"
-          ],
-          "stops": 2,
-          "layovers": [
-            "ORD",
-            "SEA"
-          ],
-          "durationMin": 813,
-          "departTime": "2027-03-17 10:05",
-          "arriveTime": "2027-03-17 21:38",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFaE5CUVRNNU5qTjhRVk0wTURkOFFWTXhORFl4R2dzSS9PRVBFQUlhQTFWVFJEZ2NjUHpoRHc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiQUEiLCIzOTYzIl0sWyJPUkQiLCIyMDI3LTAzLTE3IiwiU0VBIixudWxsLCJBUyIsIjQwNyJdLFsiU0VBIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiQVMiLCIxNDYxIl1dXQ=="
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0l0WVlORUFJYUExVlRSRGdjY0xXR0RRPT0iLFtbIkNJRCIsIjIwMjctMDMtMTciLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
         },
         {
           "origin": "CID",
@@ -3347,7 +3324,7 @@
           "durationMin": 336,
           "departTime": "2027-03-17 11:00",
           "arriveTime": "2027-03-17 14:36",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aWc1UThRQWhvRFZWTkVPQnh3b09VUCIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTE3IiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0=",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aWc1UThRQWhvRFZWTkVPQnh3b09VUCIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTE3IiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0=",
           "returnFlight": {
             "origin": "PSP",
             "destination": "CID",
@@ -3372,7 +3349,30 @@
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 6081,
+          "price": 3165,
+          "airlines": [
+            "American",
+            "Alaska"
+          ],
+          "flightNumbers": [
+            "AA 3963",
+            "AS 407",
+            "AS 1461"
+          ],
+          "stops": 2,
+          "layovers": [
+            "ORD",
+            "SEA"
+          ],
+          "durationMin": 813,
+          "departTime": "2027-03-17 10:05",
+          "arriveTime": "2027-03-17 21:38",
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFaE5CUVRNNU5qTjhRVk0wTURkOFFWTXhORFl4R2dzSTFLZ1RFQUlhQTFWVFJEZ2NjTlNvRXc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xNyIsIk9SRCIsbnVsbCwiQUEiLCIzOTYzIl0sWyJPUkQiLCIyMDI3LTAzLTE3IiwiU0VBIixudWxsLCJBUyIsIjQwNyJdLFsiU0VBIiwiMjAyNy0wMy0xNyIsIlBTUCIsbnVsbCwiQVMiLCIxNDYxIl1dXQ=="
+        },
+        {
+          "origin": "CID",
+          "destination": "PSP",
+          "price": 6663,
           "airlines": [
             "American",
             "Alaska"
@@ -3390,7 +3390,7 @@
           "durationMin": 739,
           "departTime": "2027-03-17 10:05",
           "arriveTime": "2027-03-17 20:24",
-          "departureToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQlZrdEtSV2RDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxaa2xSU0RGNVFUUkJFaEpCUVRNNU5qTjhRVk16TWpWOFFWTXpORElhQ3dqa2ppVVFBaG9EVlZORU9CeHc1STRsIixbWyJDSUQiLCIyMDI3LTAzLTE3IiwiT1JEIixudWxsLCJBQSIsIjM5NjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJQRFgiLG51bGwsIkFTIiwiMzI1Il0sWyJQRFgiLCIyMDI3LTAzLTE3IiwiUFNQIixudWxsLCJBUyIsIjM0MiJdXV0="
+          "departureToken": "WyJDalJJYmpoVGNrZGlWVTF1Y2tWQlJXazJRbWRDUnkwdExTMHRMUzB0ZG5SaVluVXhPRUZCUVVGQlIzTm9TRGQzUzB4T2RrRkJFaEpCUVRNNU5qTjhRVk16TWpWOFFWTXpORElhQ3dpODFTZ1FBaG9EVlZORU9CeHd2TlVvIixbWyJDSUQiLCIyMDI3LTAzLTE3IiwiT1JEIixudWxsLCJBQSIsIjM5NjMiXSxbIk9SRCIsIjIwMjctMDMtMTciLCJQRFgiLG51bGwsIkFTIiwiMzI1Il0sWyJQRFgiLCIyMDI3LTAzLTE3IiwiUFNQIixudWxsLCJBUyIsIjM0MiJdXV0="
         }
       ]
     },
@@ -3647,7 +3647,7 @@
       "depart": "2027-03-18",
       "return": "2027-03-23",
       "nights": 5,
-      "fetchedAt": "2026-12-14T11:09:30.342Z",
+      "fetchedAt": "2026-12-15T11:08:46.446Z",
       "googleFlightsUrl": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTE4agcIARIDQ0lEcgcIARIDUFNQGh4SCjIwMjctMDMtMjNqBwgBEgNQU1ByBwgBEgNDSURAAUABQAFIAXABmAEB&tfu=EgIIAQ",
       "options": [
         {
@@ -3670,7 +3670,27 @@
           "durationMin": 591,
           "departTime": "2027-03-18 06:48",
           "arriveTime": "2027-03-18 14:39",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFaE5FVERVeU5EaDhSRXc0TmpoOFJFd3lOVGcxR2dzSXd1a0dFQUlhQTFWVFJEZ2NjTUxwQmc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk1TUCIsbnVsbCwiREwiLCI1MjQ4Il0sWyJNU1AiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJETCIsIjg2OCJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiREwiLCIyNTg1Il1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFaE5FVERVeU5EaDhSRXc0TmpoOFJFd3lOVGcxR2dzSXd1a0dFQUlhQTFWVFJEZ2NjTUxwQmc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk1TUCIsbnVsbCwiREwiLCI1MjQ4Il0sWyJNU1AiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJETCIsIjg2OCJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiREwiLCIyNTg1Il1dXQ==",
+          "returnFlight": {
+            "origin": "PSP",
+            "destination": "CID",
+            "price": 1119,
+            "airlines": [
+              "Delta"
+            ],
+            "flightNumbers": [
+              "DL 724",
+              "DL 5290"
+            ],
+            "stops": 1,
+            "layovers": [
+              "MSP"
+            ],
+            "durationMin": 315,
+            "departTime": "2027-03-23 15:44",
+            "arriveTime": "2027-03-23 22:59"
+          },
+          "returnUrl": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhqDARIKMjAyNy0wMy0xOCIgCgNDSUQSCjIwMjctMDMtMTgaA01TUCoCREwyBDUyNDgiHwoDTVNQEgoyMDI3LTAzLTE4GgNTRUEqAkRMMgM4NjgiIAoDU0VBEgoyMDI3LTAzLTE4GgNQU1AqAkRMMgQyNTg1agcIARIDQ0lEcgcIARIDUFNQGh4SCjIwMjctMDMtMjNqBwgBEgNQU1ByBwgBEgNDSURAAUABQAFIAXABmAEB&tfu=EgIIAQ"
         },
         {
           "origin": "CID",
@@ -3690,7 +3710,7 @@
           "durationMin": 465,
           "departTime": "2027-03-18 15:21",
           "arriveTime": "2027-03-18 21:06",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3aVFyd2NRQWhvRFZWTkVPQnh3a0s4SCIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMTgiLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0=",
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3aVFyd2NRQWhvRFZWTkVPQnh3a0s4SCIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMTgiLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0=",
           "returnFlight": {
             "origin": "PSP",
             "destination": "CID",
@@ -3732,29 +3752,7 @@
           "durationMin": 695,
           "departTime": "2027-03-18 07:45",
           "arriveTime": "2027-03-18 17:20",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFaE5WUVRJMk0zeFZRVEkzTlRGOFZVRXlOakF5R2dzSXlvMElFQUlhQTFWVFJEZ2NjTXFOQ0E9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTgiLCJERU4iLG51bGwsIlVBIiwiMjc1MSJdLFsiREVOIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiVUEiLCIyNjAyIl1dXQ=="
-        },
-        {
-          "origin": "CID",
-          "destination": "PSP",
-          "price": 1329,
-          "airlines": [
-            "United"
-          ],
-          "flightNumbers": [
-            "UA 263",
-            "UA 1054",
-            "UA 2602"
-          ],
-          "stops": 2,
-          "layovers": [
-            "ORD",
-            "DEN"
-          ],
-          "durationMin": 695,
-          "departTime": "2027-03-18 07:45",
-          "arriveTime": "2027-03-18 17:20",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFaE5WUVRJMk0zeFZRVEV3TlRSOFZVRXlOakF5R2dzSXlvMElFQUlhQTFWVFJEZ2NjTXFOQ0E9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTgiLCJERU4iLG51bGwsIlVBIiwiMTA1NCJdLFsiREVOIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiVUEiLCIyNjAyIl1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFaE5WUVRJMk0zeFZRVEkzTlRGOFZVRXlOakF5R2dzSXlvMElFQUlhQTFWVFJEZ2NjTXFOQ0E9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiVUEiLCIyNjMiXSxbIk9SRCIsIjIwMjctMDMtMTgiLCJERU4iLG51bGwsIlVBIiwiMjc1MSJdLFsiREVOIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiVUEiLCIyNjAyIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -3774,7 +3772,7 @@
           "durationMin": 366,
           "departTime": "2027-03-18 14:39",
           "arriveTime": "2027-03-18 18:45",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lyYklJRUFJYUExVlRSRGdjY0syeUNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lyYklJRUFJYUExVlRSRGdjY0syeUNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -3794,7 +3792,7 @@
           "durationMin": 349,
           "departTime": "2027-03-18 08:55",
           "arriveTime": "2027-03-18 12:44",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0k3ZjhKRUFJYUExVlRSRGdjY08zL0NRPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0k3ZjhKRUFJYUExVlRSRGdjY08zL0NRPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -3814,7 +3812,7 @@
           "durationMin": 449,
           "departTime": "2027-03-18 16:17",
           "arriveTime": "2027-03-18 21:46",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZzFCUVRNMk1qaDhRVUV5TnpBNUdnc0lpSmdLRUFJYUExVlRSRGdjY0lpWUNnPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJERlciLG51bGwsIkFBIiwiMzYyOCJdLFsiREZXIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIyNzA5Il1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZzFCUVRNMk1qaDhRVUV5TnpBNUdnc0lpSmdLRUFJYUExVlRSRGdjY0lpWUNnPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJERlciLG51bGwsIkFBIiwiMzYyOCJdLFsiREZXIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIyNzA5Il1dXQ=="
         },
         {
           "origin": "CID",
@@ -3834,27 +3832,27 @@
           "durationMin": 378,
           "departTime": "2027-03-18 10:01",
           "arriveTime": "2027-03-18 14:19",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZzFCUVRVMU9EZDhRVUV5TURBNEdnc0kxYm9NRUFJYUExVlRSRGdjY05XNkRBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJERlciLG51bGwsIkFBIiwiNTU4NyJdLFsiREZXIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIyMDA4Il1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZzFCUVRVMU9EZDhRVUV5TURBNEdnc0kxYm9NRUFJYUExVlRSRGdjY05XNkRBPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJERlciLG51bGwsIkFBIiwiNTU4NyJdLFsiREZXIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIyMDA4Il1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 2147,
+          "price": 2135,
           "airlines": [
-            "American"
+            "Delta"
           ],
           "flightNumbers": [
-            "AA 3662",
-            "AA 2377"
+            "DL 4899",
+            "DL 724"
           ],
           "stops": 1,
           "layovers": [
-            "PHX"
+            "MSP"
           ],
-          "durationMin": 348,
-          "departTime": "2027-03-18 07:35",
-          "arriveTime": "2027-03-18 11:23",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0kzSXdORUFJYUExVlRSRGdjY055TURRPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
+          "durationMin": 336,
+          "departTime": "2027-03-18 11:00",
+          "arriveTime": "2027-03-18 14:36",
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aXZndzBRQWhvRFZWTkVPQnh3cjRNTiIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTE4IiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0="
         },
         {
           "origin": "CID",
@@ -3877,27 +3875,27 @@
           "durationMin": 849,
           "departTime": "2027-03-18 10:10",
           "arriveTime": "2027-03-18 22:19",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFaE5CUVRNNU5qTjhRVk0wTURkOFFWTXhORFl4R2dzSTVOWU5FQUlhQTFWVFJEZ2NjT1RXRFE9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiQUEiLCIzOTYzIl0sWyJPUkQiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJBUyIsIjQwNyJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQVMiLCIxNDYxIl1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFaE5CUVRNNU5qTjhRVk0wTURkOFFWTXhORFl4R2dzSTVOWU5FQUlhQTFWVFJEZ2NjT1RXRFE9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiQUEiLCIzOTYzIl0sWyJPUkQiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJBUyIsIjQwNyJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQVMiLCIxNDYxIl1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 2588,
+          "price": 2297,
           "airlines": [
-            "Delta"
+            "American"
           ],
           "flightNumbers": [
-            "DL 4899",
-            "DL 724"
+            "AA 3662",
+            "AA 2377"
           ],
           "stops": 1,
           "layovers": [
-            "MSP"
+            "PHX"
           ],
-          "durationMin": 336,
-          "departTime": "2027-03-18 11:00",
-          "arriveTime": "2027-03-18 14:36",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aWc1UThRQWhvRFZWTkVPQnh3b09VUCIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTE4IiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0="
+          "durationMin": 348,
+          "departTime": "2027-03-18 07:35",
+          "arriveTime": "2027-03-18 11:23",
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0k4WUVPRUFJYUExVlRSRGdjY1BHQkRnPT0iLFtbIkNJRCIsIjIwMjctMDMtMTgiLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
         },
         {
           "origin": "CID",
@@ -3920,7 +3918,7 @@
           "durationMin": 808,
           "departTime": "2027-03-18 05:29",
           "arriveTime": "2027-03-18 16:57",
-          "departureToken": "WyJDalJJU2taUk5IcFJOM3B5VTJOQlRuTndVMEZDUnkwdExTMHRMUzB0TFMxNWJHNWlPVUZCUVVGQlIzTm1lbTF2UW1kb01qQkJFaE5CUVRRMU9UZDhRVk16TVRKOFFWTXhOek14R2dzSTBQVVFFQUlhQTFWVFJEZ2NjTkQxRUE9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiQUEiLCI0NTk3Il0sWyJPUkQiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJBUyIsIjMxMiJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQVMiLCIxNzMxIl1dXQ=="
+          "departureToken": "WyJDalJJTjBkVWN6SklWRmd5VFRoQlJ6ZE9kbWRDUnkwdExTMHRMUzB0TFc5NVltOHhNRUZCUVVGQlIzTm9TRGMwUTJ0RFYybEJFaE5CUVRRMU9UZDhRVk16TVRKOFFWTXhOek14R2dzSTBQVVFFQUlhQTFWVFJEZ2NjTkQxRUE9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk9SRCIsbnVsbCwiQUEiLCI0NTk3Il0sWyJPUkQiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJBUyIsIjMxMiJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiQVMiLCIxNzMxIl1dXQ=="
         }
       ]
     },
@@ -3951,7 +3949,27 @@
           "durationMin": 591,
           "departTime": "2027-03-18 06:48",
           "arriveTime": "2027-03-18 14:39",
-          "departureToken": "WyJDalJJVGpVMlJFSnZTbVY2TTBsQlZtSkxTVkZDUnkwdExTMHRMUzB0TFMxMmRIRjVNMEZCUVVGQlIzTm1lbTFaUlV4UVpFZEJFaE5FVERVeU5EaDhSRXc0TmpoOFJFd3lOVGcxR2dzSXd1a0dFQUlhQTFWVFJEZ2NjTUxwQmc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk1TUCIsbnVsbCwiREwiLCI1MjQ4Il0sWyJNU1AiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJETCIsIjg2OCJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiREwiLCIyNTg1Il1dXQ=="
+          "departureToken": "WyJDalJJVGpVMlJFSnZTbVY2TTBsQlZtSkxTVkZDUnkwdExTMHRMUzB0TFMxMmRIRjVNMEZCUVVGQlIzTm1lbTFaUlV4UVpFZEJFaE5FVERVeU5EaDhSRXc0TmpoOFJFd3lOVGcxR2dzSXd1a0dFQUlhQTFWVFJEZ2NjTUxwQmc9PSIsW1siQ0lEIiwiMjAyNy0wMy0xOCIsIk1TUCIsbnVsbCwiREwiLCI1MjQ4Il0sWyJNU1AiLCIyMDI3LTAzLTE4IiwiU0VBIixudWxsLCJETCIsIjg2OCJdLFsiU0VBIiwiMjAyNy0wMy0xOCIsIlBTUCIsbnVsbCwiREwiLCIyNTg1Il1dXQ==",
+          "returnFlight": {
+            "origin": "PSP",
+            "destination": "CID",
+            "price": 1119,
+            "airlines": [
+              "Delta"
+            ],
+            "flightNumbers": [
+              "DL 724",
+              "DL 5290"
+            ],
+            "stops": 1,
+            "layovers": [
+              "MSP"
+            ],
+            "durationMin": 315,
+            "departTime": "2027-03-24 15:44",
+            "arriveTime": "2027-03-24 22:59"
+          },
+          "returnUrl": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhqDARIKMjAyNy0wMy0xOCIgCgNDSUQSCjIwMjctMDMtMTgaA01TUCoCREwyBDUyNDgiHwoDTVNQEgoyMDI3LTAzLTE4GgNTRUEqAkRMMgM4NjgiIAoDU0VBEgoyMDI3LTAzLTE4GgNQU1AqAkRMMgQyNTg1agcIARIDQ0lEcgcIARIDUFNQGh4SCjIwMjctMDMtMjRqBwgBEgNQU1ByBwgBEgNDSURAAUABQAFIAXABmAEB&tfu=EgIIAQ"
         },
         {
           "origin": "CID",
@@ -4916,13 +4934,13 @@
       "depart": "2027-03-20",
       "return": "2027-03-24",
       "nights": 4,
-      "fetchedAt": "2026-12-04T11:07:41.638Z",
+      "fetchedAt": "2026-12-15T11:08:47.999Z",
       "googleFlightsUrl": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTIwagcIARIDQ0lEcgcIARIDUFNQGh4SCjIwMjctMDMtMjRqBwgBEgNQU1ByBwgBEgNDSURAAUABQAFIAXABmAEB&tfu=EgIIAQ",
       "options": [
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1275,
+          "price": 1279,
           "airlines": [
             "United"
           ],
@@ -4937,7 +4955,7 @@
           "durationMin": 469,
           "departTime": "2027-03-20 15:17",
           "arriveTime": "2027-03-20 21:06",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3ak02d2NRQWhvRFZWTkVPQnh3ek9zSCIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMjAiLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0=",
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3akg1Z2NRQWhvRFZWTkVPQnh3eCtZSCIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMjAiLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0=",
           "returnFlight": {
             "origin": "PSP",
             "destination": "CID",
@@ -4967,26 +4985,6 @@
             "American"
           ],
           "flightNumbers": [
-            "AA 3662",
-            "AA 2377"
-          ],
-          "stops": 1,
-          "layovers": [
-            "PHX"
-          ],
-          "durationMin": 348,
-          "departTime": "2027-03-20 07:35",
-          "arriveTime": "2027-03-20 11:23",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
-        },
-        {
-          "origin": "CID",
-          "destination": "PSP",
-          "price": 1449,
-          "airlines": [
-            "American"
-          ],
-          "flightNumbers": [
             "AA 2424",
             "AA 1991"
           ],
@@ -4997,7 +4995,7 @@
           "durationMin": 366,
           "departTime": "2027-03-20 14:39",
           "arriveTime": "2027-03-20 18:45",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -5017,12 +5015,32 @@
           "durationMin": 449,
           "departTime": "2027-03-20 16:17",
           "arriveTime": "2027-03-20 21:46",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZzFCUVRNMk1qaDhRVUV5TnpBNUdnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiMzYyOCJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyNzA5Il1dXQ=="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZzFCUVRNMk1qaDhRVUV5TnpBNUdnc0lxdXNJRUFJYUExVlRSRGdjY0tyckNBPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiMzYyOCJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyNzA5Il1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1566,
+          "price": 1482,
+          "airlines": [
+            "American"
+          ],
+          "flightNumbers": [
+            "AA 3662",
+            "AA 2377"
+          ],
+          "stops": 1,
+          "layovers": [
+            "PHX"
+          ],
+          "durationMin": 348,
+          "departTime": "2027-03-20 07:35",
+          "arriveTime": "2027-03-20 11:23",
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0lqb1VKRUFJYUExVlRSRGdjY0k2RkNRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
+        },
+        {
+          "origin": "CID",
+          "destination": "PSP",
+          "price": 1803,
           "airlines": [
             "American"
           ],
@@ -5037,7 +5055,7 @@
           "durationMin": 378,
           "departTime": "2027-03-20 10:01",
           "arriveTime": "2027-03-20 14:19",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZzFCUVRVMU9EZDhRVUV5TURBNEdnc0kzc1lKRUFJYUExVlRSRGdjY043R0NRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiNTU4NyJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMDA4Il1dXQ=="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZzFCUVRVMU9EZDhRVUV5TURBNEdnc0k4djhLRUFJYUExVlRSRGdjY1BML0NnPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiNTU4NyJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMDA4Il1dXQ=="
         },
         {
           "origin": "CID",
@@ -5057,7 +5075,7 @@
           "durationMin": 336,
           "departTime": "2027-03-20 11:00",
           "arriveTime": "2027-03-20 14:36",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aXZndzBRQWhvRFZWTkVPQnh3cjRNTiIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aXZndzBRQWhvRFZWTkVPQnh3cjRNTiIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0="
         },
         {
           "origin": "CID",
@@ -5077,12 +5095,12 @@
           "durationMin": 357,
           "departTime": "2027-03-20 06:48",
           "arriveTime": "2027-03-20 10:45",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZzFFVERVeU5EaDhSRXd5TlRZMUdnc0lyNE1ORUFJYUExVlRSRGdjY0srRERRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJNU1AiLG51bGwsIkRMIiwiNTI0OCJdLFsiTVNQIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiREwiLCIyNTY1Il1dXQ=="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZzFFVERVeU5EaDhSRXd5TlRZMUdnc0lyNE1ORUFJYUExVlRSRGdjY0srRERRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJNU1AiLG51bGwsIkRMIiwiNTI0OCJdLFsiTVNQIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiREwiLCIyNTY1Il1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 2300,
+          "price": 2209,
           "airlines": [
             "United"
           ],
@@ -5097,12 +5115,12 @@
           "durationMin": 349,
           "departTime": "2027-03-20 08:55",
           "arriveTime": "2027-03-20 12:44",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0lrWVFPRUFJYUExVlRSRGdjY0pHRURnPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0l5NzBORUFJYUExVlRSRGdjY011OURRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 2862,
+          "price": 2920,
           "airlines": [
             "American",
             "Alaska"
@@ -5120,7 +5138,7 @@
           "durationMin": 870,
           "departTime": "2027-03-20 10:10",
           "arriveTime": "2027-03-20 22:40",
-          "departureToken": "WyJDalJJZW1FMk5uSmZZMk0yWkVGQlFqTmtjSGRDUnkwdExTMHRMWGxwWVhFeE55MXVNa0ZCUVVGQlIzTlRibll3UjB0bGFGZEJFaEpCUVRNNU5qTjhRVk0wTURkOFFWTXlOVElhQ3dqNHV4RVFBaG9EVlZORU9CeHcrTHNSIixbWyJDSUQiLCIyMDI3LTAzLTIwIiwiT1JEIixudWxsLCJBQSIsIjM5NjMiXSxbIk9SRCIsIjIwMjctMDMtMjAiLCJTRUEiLG51bGwsIkFTIiwiNDA3Il0sWyJTRUEiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJBUyIsIjI1MiJdXV0="
+          "departureToken": "WyJDalJJTTBkUlgwdHdOMFZYYUdkQlJVNUJjM2RDUnkwdExTMHRMUzB0TFMxMmQyMTNPRUZCUVVGQlIzTm9TRGM0UzA5RVNWbEJFaEpCUVRNNU5qTjhRVk0wTURkOFFWTXlOVElhQ3dpLzZCRVFBaG9EVlZORU9CeHd2K2dSIixbWyJDSUQiLCIyMDI3LTAzLTIwIiwiT1JEIixudWxsLCJBQSIsIjM5NjMiXSxbIk9SRCIsIjIwMjctMDMtMjAiLCJTRUEiLG51bGwsIkFTIiwiNDA3Il0sWyJTRUEiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJBUyIsIjI1MiJdXV0="
         }
       ]
     },
@@ -5128,13 +5146,13 @@
       "depart": "2027-03-20",
       "return": "2027-03-25",
       "nights": 5,
-      "fetchedAt": "2026-12-04T11:07:43.061Z",
+      "fetchedAt": "2026-12-15T11:08:50.946Z",
       "googleFlightsUrl": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTIwagcIARIDQ0lEcgcIARIDUFNQGh4SCjIwMjctMDMtMjVqBwgBEgNQU1ByBwgBEgNDSURAAUABQAFIAXABmAEB&tfu=EgIIAQ",
       "options": [
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1325,
+          "price": 1312,
           "airlines": [
             "United"
           ],
@@ -5149,32 +5167,12 @@
           "durationMin": 469,
           "departTime": "2027-03-20 15:17",
           "arriveTime": "2027-03-20 21:06",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3aTRpZ2dRQWhvRFZWTkVPQnh3dUlvSSIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMjAiLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZ3hWUVRVeE5IeFZRVEkyTkRRYUN3aXVnQWdRQWhvRFZWTkVPQnh3cm9BSSIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIkRFTiIsbnVsbCwiVUEiLCI1MTQiXSxbIkRFTiIsIjIwMjctMDMtMjAiLCJQU1AiLG51bGwsIlVBIiwiMjY0NCJdXV0="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1496,
-          "airlines": [
-            "American"
-          ],
-          "flightNumbers": [
-            "AA 3662",
-            "AA 2377"
-          ],
-          "stops": 1,
-          "layovers": [
-            "PHX"
-          ],
-          "durationMin": 348,
-          "departTime": "2027-03-20 07:35",
-          "arriveTime": "2027-03-20 11:23",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0lrNUFKRUFJYUExVlRSRGdjY0pPUUNRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
-        },
-        {
-          "origin": "CID",
-          "destination": "PSP",
-          "price": 1496,
+          "price": 1586,
           "airlines": [
             "American"
           ],
@@ -5189,12 +5187,12 @@
           "durationMin": 366,
           "departTime": "2027-03-20 14:39",
           "arriveTime": "2027-03-20 18:45",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0lrNUFKRUFJYUExVlRSRGdjY0pPUUNRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZzFCUVRJME1qUjhRVUV4T1RreEdnc0l1TllKRUFJYUExVlRSRGdjY0xqV0NRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMjQyNCJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIxOTkxIl1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1496,
+          "price": 1586,
           "airlines": [
             "American"
           ],
@@ -5209,12 +5207,32 @@
           "durationMin": 449,
           "departTime": "2027-03-20 16:17",
           "arriveTime": "2027-03-20 21:46",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZzFCUVRNMk1qaDhRVUV5TnpBNUdnc0lrNUFKRUFJYUExVlRSRGdjY0pPUUNRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiMzYyOCJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyNzA5Il1dXQ=="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZzFCUVRNMk1qaDhRVUV5TnpBNUdnc0l1TllKRUFJYUExVlRSRGdjY0xqV0NRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiMzYyOCJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyNzA5Il1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 1850,
+          "price": 1619,
+          "airlines": [
+            "American"
+          ],
+          "flightNumbers": [
+            "AA 3662",
+            "AA 2377"
+          ],
+          "stops": 1,
+          "layovers": [
+            "PHX"
+          ],
+          "durationMin": 348,
+          "departTime": "2027-03-20 07:35",
+          "arriveTime": "2027-03-20 11:23",
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZzFCUVRNMk5qSjhRVUV5TXpjM0dnc0luUEFKRUFJYUExVlRSRGdjY0p6d0NRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJQSFgiLG51bGwsIkFBIiwiMzY2MiJdLFsiUEhYIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMzc3Il1dXQ=="
+        },
+        {
+          "origin": "CID",
+          "destination": "PSP",
+          "price": 1940,
           "airlines": [
             "American"
           ],
@@ -5229,7 +5247,7 @@
           "durationMin": 378,
           "departTime": "2027-03-20 10:01",
           "arriveTime": "2027-03-20 14:19",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZzFCUVRVMU9EZDhRVUV5TURBNEdnc0kyS1FMRUFJYUExVlRSRGdjY05pa0N3PT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiNTU4NyJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMDA4Il1dXQ=="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZzFCUVRVMU9EZDhRVUV5TURBNEdnc0lnT3NMRUFJYUExVlRSRGdjY0lEckN3PT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERlciLG51bGwsIkFBIiwiNTU4NyJdLFsiREZXIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiQUEiLCIyMDA4Il1dXQ=="
         },
         {
           "origin": "CID",
@@ -5249,7 +5267,7 @@
           "durationMin": 336,
           "departTime": "2027-03-20 11:00",
           "arriveTime": "2027-03-20 14:36",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aVFuUTBRQWhvRFZWTkVPQnh3a0owTiIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZ3hFVERRNE9UbDhSRXczTWpRYUN3aVFuUTBRQWhvRFZWTkVPQnh3a0owTiIsW1siQ0lEIiwiMjAyNy0wMy0yMCIsIk1TUCIsbnVsbCwiREwiLCI0ODk5Il0sWyJNU1AiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJETCIsIjcyNCJdXV0="
         },
         {
           "origin": "CID",
@@ -5269,12 +5287,12 @@
           "durationMin": 357,
           "departTime": "2027-03-20 06:48",
           "arriveTime": "2027-03-20 10:45",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZzFFVERVeU5EaDhSRXd5TlRZMUdnc0lrSjBORUFJYUExVlRSRGdjY0pDZERRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJNU1AiLG51bGwsIkRMIiwiNTI0OCJdLFsiTVNQIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiREwiLCIyNTY1Il1dXQ=="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZzFFVERVeU5EaDhSRXd5TlRZMUdnc0lrSjBORUFJYUExVlRSRGdjY0pDZERRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJNU1AiLG51bGwsIkRMIiwiNTI0OCJdLFsiTVNQIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiREwiLCIyNTY1Il1dXQ=="
         },
         {
           "origin": "CID",
           "destination": "PSP",
-          "price": 2300,
+          "price": 2242,
           "airlines": [
             "United"
           ],
@@ -5289,7 +5307,7 @@
           "durationMin": 349,
           "departTime": "2027-03-20 08:55",
           "arriveTime": "2027-03-20 12:44",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0kzSVFPRUFJYUExVlRSRGdjY055RURnPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFZzFWUVRFMU1EQjhWVUV5TVRFeUdnc0lyOWNORUFJYUExVlRSRGdjY0svWERRPT0iLFtbIkNJRCIsIjIwMjctMDMtMjAiLCJERU4iLG51bGwsIlVBIiwiMTUwMCJdLFsiREVOIiwiMjAyNy0wMy0yMCIsIlBTUCIsbnVsbCwiVUEiLCIyMTEyIl1dXQ=="
         },
         {
           "origin": "CID",
@@ -5312,7 +5330,7 @@
           "durationMin": 870,
           "departTime": "2027-03-20 10:10",
           "arriveTime": "2027-03-20 22:40",
-          "departureToken": "WyJDalJJUlhaMVNYTXhNUzFYVEc5QlEwRXRWbWRDUnkwdExTMHRMUzB0TFMxNWJIVnBOa0ZCUVVGQlIzTlRiblkwUjA5bFowdEJFaEpCUVRNNU5qTjhRVk0wTURkOFFWTXlOVElhQ3dqd3JSRVFBaG9EVlZORU9CeHc4SzBSIixbWyJDSUQiLCIyMDI3LTAzLTIwIiwiT1JEIixudWxsLCJBQSIsIjM5NjMiXSxbIk9SRCIsIjIwMjctMDMtMjAiLCJTRUEiLG51bGwsIkFTIiwiNDA3Il0sWyJTRUEiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJBUyIsIjI1MiJdXV0="
+          "departureToken": "WyJDalJJWkZCWE1rNTJiMDF5UkVsQlJIUlljR2RDUnkwdExTMHRMUzB0TFhsc2IyWXhPVUZCUVVGQlIzTm9TRGhGU2xwUGJ6QkJFaEpCUVRNNU5qTjhRVk0wTURkOFFWTXlOVElhQ3dqd3JSRVFBaG9EVlZORU9CeHc4SzBSIixbWyJDSUQiLCIyMDI3LTAzLTIwIiwiT1JEIixudWxsLCJBQSIsIjM5NjMiXSxbIk9SRCIsIjIwMjctMDMtMjAiLCJTRUEiLG51bGwsIkFTIiwiNDA3Il0sWyJTRUEiLCIyMDI3LTAzLTIwIiwiUFNQIixudWxsLCJBUyIsIjI1MiJdXV0="
         }
       ]
     },
